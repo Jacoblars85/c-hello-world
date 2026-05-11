@@ -57,6 +57,8 @@
 // int main(void) {
 //    const int NUM_ELEMENTS = 20;         // Number of input integers
 //    int userVals[NUM_ELEMENTS];          // Array to hold the user's input integers
+//    int userVals[20];          // Array to hold the user's input integers
+
 
 //    int numInputs;
 //    int i;
