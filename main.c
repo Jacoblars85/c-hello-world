@@ -3,6 +3,7 @@
 
 // int main() {
 //     printf("hello world\n");
+    
 //     return 0;
 // }
 
@@ -47,6 +48,43 @@
 
 //    return 0;
 // }
+
+
+
+
+// #include <stdio.h>
+
+// int main(void) {
+//    const int NUM_ELEMENTS = 20;         // Number of input integers
+//    int userVals[NUM_ELEMENTS];          // Array to hold the user's input integers
+
+//    int numInputs;
+//    int i;
+
+//    scanf("%d", &numInputs);
+
+//    for (i = 0; i < numInputs; ++i) {
+//       scanf("%d", &userVals[i]);
+//    }
+
+//    for (i = numInputs - 1; i >= 0; --i) {
+//       printf("%d,", userVals[i]);
+//    }
+
+//    printf("\n");
+
+//    return 0;
+// }
+
+
+
+
+
+
+
+
+
+
 
 
 
