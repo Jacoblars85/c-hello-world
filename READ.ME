@@ -1,0 +1,576 @@
+CSCI 1111 - Mock Final Exam
+• Please write solutions for each of these problems in C.
+• For each problem, a completely correct solution will get a score of 100%, a nearly
+correct solution will get a score of 90%, a reasonable but mostly incorrect solution
+will get a score of 50%, and a completely incorrect solution will get a score of 0%.
+Correct pseudocode will get a score of around 50%.
+• I am relatively flexible with your submission format. You can submit separate
+C files, zip them up, or compile all your code in a text file, pdf file, or word
+document. Please make sure it’s very clear to the instructor which program is for
+which problem though.
+• If this mock exam were a real exam it would be graded out of 100 points but it is
+possible to earn up to 110 points. Each problem is worth 10 points.
+• Problems are not necessarily in order of difficulty.
+1
+Problem 1: Largest in array
+Write a program which reads in an array of integers and prints out the largest element in that
+array.
+Sample Input 1:
+2 4 6 8 10
+Sample Output 1:
+10
+Sample Input 2:
+10 2 6 4 8
+Sample Output 2:
+10
+2
+Problem 2: Sum of two largest
+Write a program which reads in a an array of integers and prints out the sum of the two largest
+elements in the array.
+Sample Input 1:
+5 4 5 3 2
+Sample Output 1:
+10
+Sample Input 2:
+6 4 2 0 -2 5
+Sample Output 2:
+11
+3
+Problem 3: Water and Ice
+It is well known that water exists in a frozen state at 32◦F and below. Write a program which
+reads in a temperature and prints out WATER if water exists as a liquid that temperature and
+ICE if water exists as a solid at that temperature.
+Sample Input 1:
+31.999
+Sample Output 1:
+ICE
+Sample Input 2:
+32
+Sample Output 2:
+ICE
+Sample Input 3:
+37.5
+Sample Output 3:
+WATER
+4
+Problem 4: ‘HI’ × n
+Write a program which reads in an integer n and prints out HI exactly n times (each HI should
+be on a different line if applicable). It’s guaranteed that n is a positive integer.
+Sample Input 1:
+1
+Sample Output 1:
+HI
+Sample Input 2:
+3
+Sample Output 2:
+HI
+HI
+HI
+5
+Problem 5: Point struct
+1. Define a struct named Point that contains two int members:
+• x (the x-coordinate)
+• y (the y-coordinate)
+2. In the main() function:
+• Create a variable of type struct Point and initialize it with values of x = 10 and
+y = 20
+• Use printf() to output the coordinates in the exact format shown below (must
+match exactly)
+Point coordinates: (10, 20)
+6
+Problem 6: Sum of Array Using Pointers
+1. In the main() function, declare an integer array named arr of size 5.
+2. Read 5 integers from the user and store them in the array arr.
+3. Use a pointer and pointer arithmetic to calculate the sum of the elements in the array.
+Do not use the array subscripting operator [] while computing the sum.
+4. Use printf() to output the sum in the exact format shown below (replace 42 with the
+actual sum):
+Sum = 42
+7
+Problem 7: Rectangle Area Function
+1. Write a function named calculateArea that takes two int parameters named length
+and width and returns their product (the area of the rectangle) as an int.
+2. In the main() function:
+• Read two integers from the user (first the length, then the width).
+• Call the calculateArea function with these values.
+• Use printf() to output the result in the exact format shown below (replace 50 with
+the actual area):
+Area = 50
+8
+Problem 8: Zero Product
+Write a program in C which takes in as input a sequence of numbers and prints out ZERO if the
+product of the numbers is 0 and NOT ZERO otherwise.
+Sample Input 1:
+2 4 6 8 0 2 0
+Sample Output 1:
+ZERO
+Sample Input 2:
+1.3 -1.3 1.4 -1.4 1.5 -1.5
+Sample Output 2:
+NOT ZERO
+9
+Problem 9: Last Character
+Write a program which reads in a string and prints out the last character of the string.
+Sample Input 1:
+Hello World!
+Sample Output 1:
+!
+Sample Input 2:
+12345678910
+Sample Output 2:
+0
+10
+Problem 10: Get there on time?
+In the input, you will have 3 integers. The first number is the distance (in miles) that you need
+to travel to your destination. The second number is the average speed that you can travel at
+(in miles per hour). The third number is how much time you have to travel to your destination
+(in hours). Print ON TIME if you can make it on time and LATE if you will be late.
+Sample Input 1:
+120 60 2
+Sample Output 1:
+ON TIME
+Sample Input 2:
+120 59 2
+Sample Output 2:
+LATE
+11
+Problem 11: Hello World! :)
+Write a program which prints Hello World!
+12
+
+
+
+
+
+
+
+
+CSCI 1111 - Mock Final Exam 2
+• Please write solutions for each of these problems in C.
+• For each problem, a completely correct solution will get a score of 100%, a nearly
+correct solution will get a score of 90%, a reasonable but mostly incorrect solution
+will get a score of 50%, and a completely incorrect solution will get a score of 0%.
+Correct pseudocode will get a score of around 50%.
+• I am relatively flexible with your submission format. You can submit separate
+C files, zip them up, or compile all your code in a text file, pdf file, or word
+document. Please make sure it’s very clear to the instructor which program is for
+which problem though.
+• If this mock exam were a real exam it would be graded out of 100 points but it is
+possible to earn up to 110 points. Each problem is worth 10 points.
+• Problems are not necessarily in order of difficulty.
+1
+Problem 1: Smallest in array
+Write a program which reads in an array of integers and prints out the smallest element in that
+array. Sample Input 1:
+10 5 8 3 12
+Sample Output 1:
+3
+Sample Input 2:
+-1 0 4 -5 2
+Sample Output 2:
+-5
+2
+Problem 2: Sum of array
+Write a program which reads in an array of integers and prints out the sum of all the elements
+in the array. Sample Input 1:
+1 2 3 4 5
+Sample Output 1:
+15
+Sample Input 2:
+-10 20 -5 6
+Sample Output 2:
+11
+3
+Problem 3: Even or Odd
+Write a program which reads in an integer and prints EVEN if it is even and ODD if it is odd.
+Sample Input 1:
+4
+Sample Output 1:
+EVEN
+Sample Input 2:
+7
+Sample Output 2:
+ODD
+Sample Input 3:
+0
+Sample Output 3:
+EVEN
+4
+Problem 4: Count up
+Write a program which reads in a positive integer n and prints the numbers from 1 to n (each
+on a separate line). Sample Input 1:
+3
+Sample Output 1:
+1
+2
+3
+Sample Input 2:
+1
+Sample Output 2:
+1
+5
+Problem 5: Student struct
+1. Define a struct named Student that contains two members:
+• int id
+• char grade
+2. In the main() function:
+• Create a variable of type struct Student and initialize it with id = 2023 and
+grade = ’A’
+• Use printf() to output the information in the exact format shown below (must
+match exactly)
+Student ID: 2023, Grade: A
+6
+Problem 6: Product of Array Using Pointers
+1. In the main() function, declare an integer array named arr of size 5.
+2. Read 5 integers from the user and store them in the array arr.
+3. Use a pointer and pointer arithmetic to calculate the product of the elements in the
+array. Do not use the array subscripting operator [] while computing the product.
+4. Use printf() to output the product in the exact format shown below (replace 120 with
+the actual product):
+Product = 120
+7
+Problem 7: Rectangle Perimeter Function
+1. Write a function named calculatePerimeter that takes two int parameters named
+length and width and returns their perimeter (2 * (length + width)) as an int.
+2. In the main() function:
+• Read two integers from the user (first the length, then the width).
+• Call the calculatePerimeter function with these values.
+• Use printf() to output the result in the exact format shown below (replace 30 with
+the actual perimeter):
+Perimeter = 30
+8
+Problem 8: Negative Number
+Write a program in C which takes in as input a sequence of numbers and prints out NEGATIVE
+if any number in the sequence is negative and NON-NEGATIVE otherwise. Sample Input 1:
+2 4 -6 8
+Sample Output 1:
+NEGATIVE
+Sample Input 2:
+1.3 1.3 1.4 1.4
+Sample Output 2:
+NON-NEGATIVE
+9
+Problem 9: First Character
+Write a program which reads in a string and prints out the first character of the string. Sample
+Input 1:
+Hello World!
+Sample Output 1:
+H
+Sample Input 2:
+12345678910
+Sample Output 2:
+1
+10
+Problem 10: Divisible?
+Write a program which reads in two integers a and b. Print DIVISIBLE if a is divisible by b
+and NOT DIVISIBLE otherwise. Sample Input 1:
+15 3
+Sample Output 1:
+DIVISIBLE
+Sample Input 2:
+14 3
+Sample Output 2:
+NOT DIVISIBLE
+11
+Problem 11: Simple Print
+Write a program which prints CSCI 1111 is awesome!
+12
+
+
+
+
+
+
+CSCI 1111 - Mock Final Exam 3
+• Please write solutions for each of these problems in C.
+• For each problem, a completely correct solution will get a score of 100%, a nearly
+correct solution will get a score of 90%, a reasonable but mostly incorrect solution
+will get a score of 50%, and a completely incorrect solution will get a score of 0%.
+Correct pseudocode will get a score of around 50%.
+• I am relatively flexible with your submission format. You can submit separate
+C files, zip them up, or compile all your code in a text file, pdf file, or word
+document. Please make sure it’s very clear to the instructor which program is for
+which problem though.
+• If this mock exam were a real exam it would be graded out of 100 points but it is
+possible to earn up to 110 points. Each problem is worth 10 points.
+• Problems are not necessarily in order of difficulty.
+1
+Problem 1: Count Evens
+Write a program which reads in an array of integers and prints out the number of even elements
+in that array.
+Sample Input 1:
+1 3 5 2 4 6
+Sample Output 1:
+3
+Sample Input 2:
+1 3 5 7 9
+Sample Output 2:
+0
+2
+Problem 2: Array Range
+Write a program which reads in an array of integers and prints out the difference between the
+largest and smallest element in that array.
+Sample Input 1:
+2 4 6 8 10
+Sample Output 1:
+8
+Sample Input 2:
+10 2 6 4 8
+Sample Output 2:
+8
+3
+Problem 3: Positive Negative Zero
+Write a program which reads in an integer and prints POSITIVE if the number is greater than
+zero, NEGATIVE if less than zero, and ZERO if it is equal to zero.
+Sample Input 1:
+5
+Sample Output 1:
+POSITIVE
+Sample Input 2:
+-3
+Sample Output 2:
+NEGATIVE
+Sample Input 3:
+0
+Sample Output 3:
+ZERO
+4
+Problem 4: Count Down
+Write a program which reads in a positive integer n and prints the numbers from n down to 1
+(each on a separate line). It’s guaranteed that n is a positive integer.
+Sample Input 1:
+3
+Sample Output 1:
+3
+2
+1
+Sample Input 2:
+1
+Sample Output 2:
+1
+5
+Problem 5: Vector struct
+1. Define a struct named Vector that contains two int members:
+• x (the x-component)
+• y (the y-component)
+2. In the main() function:
+• Create a variable of type struct Vector and initialize it with values of x = 3 and
+y = 4
+• Use printf() to output the components in the exact format shown below (must
+match exactly)
+Vector components: (3, 4)
+6
+Problem 6: Sum of Squares Using Pointers
+1. In the main() function, declare an integer array named arr of size 5.
+2. Read 5 integers from the user and store them in the array arr.
+3. Use a pointer and pointer arithmetic to calculate the sum of the squares of the elements
+in the array. Do not use the array subscripting operator [] while computing the sum.
+4. Use printf() to output the sum in the exact format shown below (replace 42 with the
+actual sum of squares):
+Sum of squares = 42
+7
+Problem 7: Box Volume Function
+1. Write a function named calculateVolume that takes three int parameters named
+length, width, and height and returns their product (the volume of the box) as an
+int.
+2. In the main() function:
+• Read three integers from the user (length, then width, then height).
+• Call the calculateVolume function with these values.
+• Use printf() to output the result in the exact format shown below (replace 60 with
+the actual volume):
+Volume = 60
+8
+Problem 8: Sum Parity
+Write a program in C which takes in as input a sequence of integers and prints out EVEN SUM
+if the sum of the numbers is even and ODD SUM otherwise.
+Sample Input 1:
+1 2 3
+Sample Output 1:
+EVEN SUM
+Sample Input 2:
+1 2
+Sample Output 2:
+ODD SUM
+9
+Problem 9: String Length
+Write a program which reads in a string and prints out the length of the string (the number of
+characters, including spaces and punctuation).
+Sample Input 1:
+Hello World!
+Sample Output 1:
+12
+Sample Input 2:
+CSCI 1111
+Sample Output 2:
+9
+10
+Problem 10: Leap Year
+Write a program which reads in an integer representing a year and prints LEAP if it is a leap
+year and NOT LEAP otherwise. A year is a leap year if it is divisible by 4 but not by 100, or if
+it is divisible by 400.
+Sample Input 1:
+2024
+Sample Output 1:
+LEAP
+Sample Input 2:
+2023
+Sample Output 2:
+NOT LEAP
+Sample Input 3:
+2000
+Sample Output 3:
+LEAP
+Sample Input 4:
+1900
+Sample Output 4:
+NOT LEAP
+11
+Problem 11: Simple Print
+Write a program which prints CSCI 1111 rocks!
+12
+
+
+
+
+
+
+CSCI 1111 - Mock Final Exam 4
+• Please write solutions for each of these problems in C.
+• For each problem, a completely correct solution will get a score of 100%, a nearly
+correct solution will get a score of 90%, a reasonable but mostly incorrect solution
+will get a score of 50%, and a completely incorrect solution will get a score of 0%.
+Correct pseudocode will get a score of around 50%.
+• I am relatively flexible with your submission format. You can submit separate
+C files, zip them up, or compile all your code in a text file, pdf file, or word
+document. Please make sure it’s very clear to the instructor which program is for
+which problem though.
+• If this mock exam were a real exam it would be graded out of 100 points but it is
+possible to earn up to 110 points. Each problem is worth 10 points.
+• Problems are not necessarily in order of difficulty.
+1
+Problem 1: Count Odds
+Write a program which reads in an array of integers and prints out the number of odd elements
+in that array.
+Sample Input 1:
+1 2 3 4 5 6
+Sample Output 1:
+3
+Sample Input 2:
+2 4 6 8 10
+Sample Output 2:
+0
+2
+Problem 2: Sum of Evens
+Write a program which reads in an array of integers and prints out the sum of all even elements
+in that array.
+Sample Input 1:
+1 2 3 4 5
+Sample Output 1:
+6
+Sample Input 2:
+10 3 20 4 5
+Sample Output 2:
+34
+3
+Problem 3: Water States
+It is well known that water freezes at 0◦C and boils at 100◦C. Write a program which reads in
+a temperature in Celsius and prints out FREEZING if the temperature is 0◦C or below, BOILING
+if the temperature is 100◦C or above, and LIQUID otherwise.
+Sample Input 1:
+-5
+Sample Output 1:
+FREEZING
+Sample Input 2:
+37.5
+Sample Output 2:
+LIQUID
+Sample Input 3:
+100
+Sample Output 3:
+BOILING
+4
+Problem 4: Multiples of 3
+Write a program which reads in a positive integer n and prints the multiples of 3 from 3 to 3n
+(each on a separate line). It’s guaranteed that n is a positive integer.
+Sample Input 1:
+2
+Sample Output 1:
+3
+6
+Sample Input 2:
+4
+Sample Output 2:
+3
+6
+9
+12
+5
+Problem 5: Circle struct
+1. Define a struct named Circle that contains one int member:
+• radius
+2. In the main() function:
+• Create a variable of type struct Circle and initialize it with radius = 5
+• Use printf() to output the radius in the exact format shown below (must match
+exactly)
+Circle radius: 5
+6
+Problem 6: Maximum in Array Using Pointers
+1. In the main() function, declare an integer array named arr of size 5.
+2. Read 5 integers from the user and store them in the array arr.
+3. Use a pointer and pointer arithmetic to find the maximum element in the array. Do
+not use the array subscripting operator [] while computing the maximum.
+4. Use printf() to output the maximum in the exact format shown below (replace 42 with
+the actual maximum):
+Maximum = 42
+7
+Problem 7: Box Surface Area Function
+1. Write a function named calculateSurfaceArea that takes three int parameters named
+length, width, and height and returns the surface area of the box 2×(length×width+
+length × height + width × height) as an int.
+2. In the main() function:
+• Read three integers from the user (length, then width, then height).
+• Call the calculateSurfaceArea function with these values.
+• Use printf() to output the result in the exact format shown below (replace 94 with
+the actual surface area):
+Surface area = 94
+8
+Problem 8: Sorted?
+Write a program in C which takes in as input a sequence of integers and prints out SORTED if
+the numbers are in non-decreasing order and UNSORTED otherwise.
+Sample Input 1:
+1 3 5 7
+Sample Output 1:
+SORTED
+Sample Input 2:
+10 8 6
+Sample Output 2:
+UNSORTED
+9
+Problem 9: Count Vowels
+Write a program which reads in a string and prints out the number of vowels (a, e, i, o, u, both
+lowercase and uppercase) in the string.
+Sample Input 1:
+Hello World!
+Sample Output 1:
+3
+Sample Input 2:
+rhythm
+Sample Output 2:
+0
+10
+Problem 10: Triangle Validity
+Write a program which reads in three positive integers a, b, and c representing the sides of a
+potential triangle. Print VALID TRIANGLE if a + b > c, a + c > b, and b + c > a, and INVALID
+TRIANGLE otherwise.
+Sample Input 1:
+3 4 5
+Sample Output 1:
+VALID TRIANGLE
+Sample Input 2:
+1 2 3
+Sample Output 2:
+INVALID TRIANGLE
+11
+Problem 11: Simple Print
+Write a program which prints CSCI 1111 is the best!
+12
