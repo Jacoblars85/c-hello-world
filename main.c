@@ -1,3 +1,258 @@
+// Question 1
+
+// #include <stdio.h>
+
+// int main() {
+//     int num;
+//     int min_val;
+
+//     if (scanf("%d", &min_val) != 1) {
+//         return 0;
+//     }
+
+//     while (scanf("%d", &num) == 1) {
+//         if (num < min_val) {
+//             min_val = num;
+//         }
+//     }
+
+//     printf("%d\n", min_val);
+
+//     return 0;
+// }
+
+
+// Question 2
+
+// #include <stdio.h>
+
+// int main() {
+//     int num;
+//     int smallest = 21474;
+//     int secondSmallest = 214748;
+//     int count = 0;
+
+//     while (scanf("%d", &num) == 1) {
+//         count++;
+
+//         if (num < smallest) {
+//             secondSmallest = smallest;
+//             smallest = num;
+
+//         } else if (num < secondSmallest) {
+//             secondSmallest = num;
+//         }
+//     }
+
+//     if (count >= 2) {
+//         printf("%d\n", smallest + secondSmallest);
+
+//     } else if (count == 1) {
+//         printf("%d\n", smallest);
+//     }
+
+//     return 0;
+// }
+
+
+// Question 3
+
+// #include <stdio.h>
+
+// int main() {
+//     float temp;
+
+//     scanf("%f", &temp);
+
+//     if (temp <= 32) {
+//         printf("FREEZING\n");
+
+//     } else if (temp >= 212) {
+//         printf("BOILING\n");
+
+//     } else {
+//         printf("LIQUID\n");
+//     }
+
+//     return 0;
+// }
+
+
+// Question 4
+
+// #include <stdio.h>
+
+// int main() {
+//     int n;
+
+//     scanf("%d", &n);
+
+//     for(int i = 0; i < n; i++) {
+//         printf("HELLO\n");
+//     }
+
+//     return 0;
+// }
+
+
+
+// Question 5
+
+// #include <stdio.h>
+
+// struct Rectangle {
+//     int length;
+//     int width;
+// };
+
+// int main() {
+//     struct Rectangle r = {15, 8};
+
+//     printf("Rectangle dimensions: %d x %d\n", r.length, r.width);
+
+//     return 0;
+// }
+
+
+// Question 6
+
+// #include <stdio.h>
+
+// int main() {
+//     int arr[5];
+
+//     for (int i = 0; i < 5; i++) {
+//         scanf("%d", &arr[i]);
+//     }
+
+//     int *ptr = arr;
+//     int min_val = *ptr;
+
+//     for (int i = 1; i < 5; i++) {
+//         ptr++;
+        
+//         if (*ptr < min_val) {
+//             min_val = *ptr;
+//         }
+//     }
+
+//     printf("Minimum = %d\n", min_val);
+
+//     return 0;
+// }
+
+
+// Question 7
+
+// #include <stdio.h>
+
+// int calculatePerimeter(int a, int b, int c) {
+//     return a + b + c;
+// }
+
+// int main() {
+//     int a;
+//     int b;
+//     int c;
+
+//     scanf("%d", &a);
+//     scanf("%d", &b);
+//     scanf("%d", &c);
+
+//     int perimeter = calculatePerimeter(a, b, c);
+
+//     printf("Perimeter = %d\n", perimeter);
+
+//     return 0;
+// }
+
+
+// Question 8
+
+// #include <stdio.h>
+
+// int main() {
+//     double num;
+//     int contains_zero = 0;
+
+//     while (scanf("%lf", &num) == 1) {
+//         if (num == 0.0) {
+//             contains_zero = 1;
+//         }
+//     }
+
+//     if (contains_zero) {
+//         printf("CONTAINS ZERO\n");
+
+//     } else {
+//         printf("NO ZERO\n");
+//     }
+
+//     return 0;
+// }
+
+
+// Question 9
+
+// #include <stdio.h>
+// #include <string.h>
+
+// int main() {
+//     char str[100];
+
+//     if (fgets(str, sizeof(str), stdin)) {
+//         str[strcspn(str, "\n")] = 0;
+
+//         printf("%zu\n", strlen(str));
+//     }
+
+//     return 0;
+// }
+
+
+// Question 10
+
+// #include <stdio.h>
+
+// int main() {
+//     int a;
+//     int b;
+//     int c;
+
+//     scanf("%d", &a);
+//     scanf("%d", &b);
+//     scanf("%d", &c);
+
+//     if (a + b > c && a + c > b && b + c > a) {
+//         printf("VALID\n");
+
+//     } else {
+//         printf("INVALID\n");
+//     }
+
+//     return 0;
+// }
+
+
+// Question 11
+
+// #include <stdio.h>
+
+// int main() {
+//     printf("CSCI 1111 Final Exam!\n");
+    
+//     return 0;
+// }
+
+
+
+
+
+
+
+
+
+
 // #include <stdio.h>
 
 
